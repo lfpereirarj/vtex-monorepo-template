@@ -1,0 +1,12 @@
+{
+  "name": "ui",
+  "vendor": "ed3digital",
+  "version": "0.0.1",
+  "title": "CHANGEME",
+  "description": "CHANGEME",
+  "builders": {
+    "pixel": "0.x"
+  },
+  "dependencies": {},
+  "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
+}
